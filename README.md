@@ -10,6 +10,9 @@
 **b-side** · <samp>out now</samp><br>
 <samp>02</samp> <a href="https://github.com/marykovziridze/clockoffice"><b>clockoffice</b></a> · a mac menu bar app that shows which claude code session is waiting for you
 
+**bonus track** · <samp>live</samp><br>
+<samp>03</samp> <a href="https://larandulina.com"><b>la randulina</b></a> · web design and a custom wordpress theme for a family lodge in the swiss alps
+
 <samp>more when it's done.</samp>
 
 <br clear="left">
